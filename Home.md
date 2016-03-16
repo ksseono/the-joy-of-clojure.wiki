@@ -1,1 +1,1 @@
-Welcome to the the-joy-of-clojure wiki!
+한글 역서 오탈자 수정 위키입니다. 
